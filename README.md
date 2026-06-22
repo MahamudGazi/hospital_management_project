@@ -200,3 +200,4 @@ hospital_management/
 ├── requirements.txt
 └── README.md
 ```
+# git-remote-add-origin-https-github.com-your-username-hospital_management_project
